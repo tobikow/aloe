@@ -1,0 +1,84 @@
+<Window x:Class="AirPlayServer.PhoneWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Connect iPhone" Width="560" Height="760" MinWidth="440" MinHeight="420"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="24,16,24,24">
+            <DockPanel>
+                <CheckBox x:Name="EnabledCheck" DockPanel.Dock="Right" Style="{StaticResource ToggleSwitch}"
+                          VerticalAlignment="Center" Checked="Option_Changed" Unchecked="Option_Changed" AutomationProperties.Name="Connect iPhone"/>
+                <TextBlock Text="Connect iPhone" Style="{StaticResource PageTitle}"/>
+            </DockPanel>
+            <TextBlock Style="{StaticResource Description}" Margin="0,4,0,0"
+                       Text="Send photos, files, text and links to this PC from the phone's browser, and use the phone as a touchpad and keyboard."/>
+            <TextBlock x:Name="ProblemText" Style="{StaticResource Warning}" Margin="0,8,0,0" Visibility="Collapsed"
+                       AutomationProperties.LiveSetting="Polite"/>
+
+            <StackPanel x:Name="ConnectPanel" Margin="0,16,0,0">
+                <Border Style="{StaticResource Card}">
+                    <StackPanel>
+                        <TextBlock Text="Scan this code with the iPhone's camera" FontWeight="SemiBold" HorizontalAlignment="Center"/>
+                        <!-- Always dark on white, with its margin, which is what cameras expect. -->
+                        <Image x:Name="CodeImage" HorizontalAlignment="Center" Margin="0,12" SnapsToDevicePixels="True"
+                               RenderOptions.BitmapScalingMode="NearestNeighbor" AutomationProperties.Name="QR code with the link for the phone"/>
+                        <TextBlock Style="{StaticResource Description}" TextAlignment="Center"
+                                   Text="Both have to be on the same network. To keep the page, choose Share, then Add to Home Screen in Safari."/>
+                    </StackPanel>
+                </Border>
+                <Border Style="{StaticResource Card}">
+                    <DockPanel>
+                        <ComboBox x:Name="AddressCombo" DockPanel.Dock="Right" Width="200" VerticalAlignment="Center"
+                                  SelectionChanged="Address_SelectionChanged" AutomationProperties.Name="Address of this PC"/>
+                        <StackPanel Margin="0,0,16,0">
+                            <TextBlock Text="Address of this PC"/>
+                            <TextBlock Style="{StaticResource Description}"
+                                       Text="Try another one if the page does not open. The name keeps working when the number changes."/>
+                        </StackPanel>
+                    </DockPanel>
+                </Border>
+                <Border Style="{StaticResource Card}">
+                    <DockPanel>
+                        <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+                            <Button x:Name="CopyButton" Content="Copy link" Click="CopyLink_Click" Margin="0,0,8,0"/>
+                            <Button Content="New code" Click="NewCode_Click" ToolTip="Phones that use the current code lose access"/>
+                        </StackPanel>
+                        <StackPanel Margin="0,0,16,0">
+                            <TextBlock Text="Link and key"/>
+                            <TextBlock Style="{StaticResource Description}"
+                                       Text="Whoever has the code and is on your network can do what is turned on here. The connection is not encrypted, so use it at home only."/>
+                        </StackPanel>
+                    </DockPanel>
+                </Border>
+            </StackPanel>
+
+            <TextBlock Text="Options" Style="{StaticResource SectionHeader}"/>
+            <Border Style="{StaticResource Card}">
+                <DockPanel>
+                    <CheckBox x:Name="RemoteCheck" DockPanel.Dock="Right" Style="{StaticResource ToggleSwitch}"
+                              VerticalAlignment="Center" Checked="Option_Changed" Unchecked="Option_Changed"
+                              AutomationProperties.Name="Let the phone control mouse and keyboard"/>
+                    <StackPanel Margin="0,0,16,0">
+                        <TextBlock Text="Let the phone control mouse and keyboard"/>
+                        <TextBlock Style="{StaticResource Description}"
+                                   Text="Touchpad, typing, and play and volume buttons. Programs that run as administrator do not react."/>
+                    </StackPanel>
+                </DockPanel>
+            </Border>
+            <Border Style="{StaticResource Card}">
+                <DockPanel>
+                    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+                        <Button Content="Open" Click="OpenFolder_Click" Margin="0,0,8,0"
+                                AutomationProperties.Name="Open the folder for received files"/>
+                        <Button Content="Change" Click="ChangeFolder_Click"
+                                AutomationProperties.Name="Change the folder for received files"/>
+                    </StackPanel>
+                    <StackPanel Margin="0,0,16,0">
+                        <TextBlock Text="Save received files to"/>
+                        <TextBlock x:Name="FolderText" Style="{StaticResource Description}"/>
+                    </StackPanel>
+                </DockPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</Window>

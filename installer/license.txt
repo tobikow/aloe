@@ -1,0 +1,11 @@
+﻿aloè is free software, and you may use, copy, share and change it.
+
+Copyright (C) 2026 tobikow. aloè is distributed under the GNU General Public License, version 3. It contains components by others under their own licenses.
+
+The app comes with ABSOLUTELY NO WARRANTY, to the extent permitted by law.
+
+The source code: https://github.com/tobikow/aloe
+
+Setup puts the full license texts, and the authors and licenses of all components, into the folder of the app: LICENSE, THIRD_PARTY_NOTICES.md and the folder "licenses".
+
+aloè is not made, approved or supported by Apple. AirPlay, AirDrop, iPhone, iPad and Mac are trademarks of Apple Inc.

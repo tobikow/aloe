@@ -1,0 +1,110 @@
+name: iPhone app
+
+# Minutes on a Mac count several times, so this only runs for changes that
+# concern the app.
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+      # Changes that still have to be compiled for the first time.
+      - "ios-*"
+    paths:
+      - "ios/**"
+      - "AirPlayServer/PhoneServer.cs"
+      - ".github/workflows/ios.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    env:
+      OUT: ${{ github.workspace }}/out
+      TEST_KEY: AAAAAAAAAAAAAAAAAAAAAA
+    defaults:
+      run:
+        shell: bash -eo pipefail {0}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@0f4a354dd5547a28c70b7853dbd95d5b67886e73 # v6.1.0
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Generate the Xcode project
+        run: |
+          mkdir -p "$OUT"
+          brew install --quiet xcodegen
+          cd ios && xcodegen generate 2>&1 | tee "$OUT/generate.log"
+
+      - name: Build aloe.ipa
+        run: |
+          cd ios
+          xcodebuild -version | tee "$OUT/device.log"
+          xcodebuild build -project PCRemote.xcodeproj -scheme PCRemote -configuration Release \
+            -destination 'generic/platform=iOS' -derivedDataPath "$RUNNER_TEMP/device" \
+            CODE_SIGNING_ALLOWED=NO 2>&1 | tee -a "$OUT/device.log" | grep -E 'error:|warning:|BUILD' || [ "${PIPESTATUS[0]}" = 0 ]
+          mkdir -p "$RUNNER_TEMP/ipa/Payload"
+          cp -R "$RUNNER_TEMP/device/Build/Products/Release-iphoneos/PCRemote.app" "$RUNNER_TEMP/ipa/Payload/"
+          app="$RUNNER_TEMP/ipa/Payload/PCRemote.app"
+          # Not a real signature. It carries the entitlements, which the tool
+          # that signs the app for a phone reads from here.
+          codesign --force --sign - --entitlements Share/PCShare.entitlements "$app/PlugIns/PCShare.appex"
+          codesign --force --sign - --entitlements App/PCRemote.entitlements "$app"
+          codesign --display --entitlements - "$app/PlugIns/PCShare.appex" | grep -q 'group.io.github.tobikow.pcremote'
+          cd "$RUNNER_TEMP/ipa" && zip -qry "$OUT/aloe.ipa" Payload
+
+      - name: Test in the simulator against the PC's server
+        run: |
+          dotnet build tests/PhoneLinkTests/PhoneLinkTests.csproj -c Release -o "$RUNNER_TEMP/server" | tail -3
+          dotnet "$RUNNER_TEMP/server/PhoneLinkTests.dll" --serve 7010 "$TEST_KEY" > "$OUT/server.log" 2>&1 &
+          device=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          phones = [(runtime, d["name"], d["udid"]) for runtime, ds in json.load(sys.stdin)["devices"].items()
+                    if "iOS" in runtime for d in ds if d["name"].startswith("iPhone")]
+          print(max(phones)[2])')
+          defaults write com.apple.iphonesimulator ConnectHardwareKeyboard -bool false
+          curl -s --retry 20 --retry-connrefused --retry-delay 1 -o /dev/null http://127.0.0.1:7010/
+          cd ios
+          xcodebuild test -project PCRemote.xcodeproj -scheme PCRemote -destination "id=$device" \
+            -derivedDataPath "$RUNNER_TEMP/simulator" -resultBundlePath "$RUNNER_TEMP/tests.xcresult" \
+            -parallel-testing-enabled NO 2>&1 | tee "$OUT/tests.log" | grep -E 'error:|Test Case|TEST|BUILD'
+
+      - name: Check what the server received
+        run: |
+          cat "$OUT/server.log"
+          for expected in 'input move: "[1-9]' 'input down: "left"' 'input down: "right"' 'input key: "volumeup"' \
+              'input text: "a' 'get clipboard' 'file: "żółw 1+1.txt 300000"' 'file: "two.bin 300000"' \
+              'link: "https://example.com/a?b=c"'; do
+            grep -q -- "$expected" "$OUT/server.log" || { echo "::error::Not received: $expected"; exit 1; }
+          done
+
+      - name: Publish the app to the ios-build branch
+        if: always()
+        env:
+          PUSH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -d "$RUNNER_TEMP/tests.xcresult" ]; then
+            xcrun xcresulttool export attachments --path "$RUNNER_TEMP/tests.xcresult" --output-path "$OUT/screenshots" || true
+          fi
+          cd "$OUT"
+          git init -q
+          git checkout -q -b ios-build
+          git config user.name 'github-actions'
+          git config user.email 'github-actions@users.noreply.github.com'
+          git add -A
+          git commit -q -m "iPhone app of $GITHUB_SHA (${{ job.status }})"
+          git push -f -q "https://x-access-token:$PUSH_TOKEN@github.com/$GITHUB_REPOSITORY.git" ios-build
