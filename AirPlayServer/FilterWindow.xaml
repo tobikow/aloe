@@ -1,0 +1,76 @@
+<Window x:Class="AirPlayServer.FilterWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Picture filters" Width="600" Height="720" MinWidth="480" MinHeight="480"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="24,16,24,24">
+            <DockPanel>
+                <CheckBox x:Name="EnabledCheck" DockPanel.Dock="Right" Style="{StaticResource ToggleSwitch}"
+                          VerticalAlignment="Center" Content="Filters on" Checked="Enabled_Changed" Unchecked="Enabled_Changed"
+                          AutomationProperties.Name="Filters on" ToolTip="V turns them on or off during a session"/>
+                <TextBlock Text="Picture filters" Style="{StaticResource PageTitle}"/>
+            </DockPanel>
+            <TextBlock x:Name="NoVideoText" Style="{StaticResource Description}" Margin="0,4,0,0"
+                       Text="Connect a device to see the changes as you make them."/>
+
+            <Border Style="{StaticResource Card}" Margin="0,16,0,4">
+                <StackPanel>
+                    <DockPanel>
+                        <ComboBox x:Name="PresetCombo" DockPanel.Dock="Right" Width="220" VerticalAlignment="Center"
+                                  SelectionChanged="Preset_SelectionChanged" AutomationProperties.Name="Preset"/>
+                        <StackPanel Margin="0,0,16,0">
+                            <TextBlock Text="Preset"/>
+                            <TextBlock Style="{StaticResource Description}" Text="A starting point for the sliders below"/>
+                        </StackPanel>
+                    </DockPanel>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,12,0,0">
+                        <Button x:Name="CompareButton" Content="Hold to see original" Margin="0,0,8,0"
+                                ToolTip="Shows the picture without filters while you hold it"/>
+                        <Button Content="Reset" Click="Reset_Click" ToolTip="No filters, no mirroring"/>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+
+            <!-- One card per group of VideoFilters.Controls, filled in code. -->
+            <StackPanel x:Name="Groups"/>
+
+            <TextBlock Text="Invert and orientation" Style="{StaticResource SectionHeader}"/>
+            <Border Style="{StaticResource Card}">
+                <DockPanel>
+                    <ComboBox x:Name="InvertCombo" DockPanel.Dock="Right" Width="180" VerticalAlignment="Center"
+                              SelectionChanged="Invert_SelectionChanged" AutomationProperties.Name="Invert colors"/>
+                    <StackPanel Margin="0,0,16,0">
+                        <TextBlock Text="Invert colors"/>
+                        <TextBlock Style="{StaticResource Description}"
+                                   Text="Brightness only turns white pages dark and keeps the colors"/>
+                    </StackPanel>
+                </DockPanel>
+            </Border>
+            <Border Style="{StaticResource Card}">
+                <DockPanel>
+                    <CheckBox x:Name="MirrorCheck" DockPanel.Dock="Right" Style="{StaticResource ToggleSwitch}"
+                              VerticalAlignment="Center" Checked="Orientation_Changed" Unchecked="Orientation_Changed"
+                              AutomationProperties.Name="Mirror left and right"/>
+                    <StackPanel Margin="0,0,16,0">
+                        <TextBlock Text="Mirror left and right"/>
+                        <TextBlock Style="{StaticResource Description}"
+                                   Text="For a front camera or a rear projection. Works with the filters off too."/>
+                    </StackPanel>
+                </DockPanel>
+            </Border>
+            <Border Style="{StaticResource Card}">
+                <DockPanel>
+                    <CheckBox x:Name="FlipCheck" DockPanel.Dock="Right" Style="{StaticResource ToggleSwitch}"
+                              VerticalAlignment="Center" Checked="Orientation_Changed" Unchecked="Orientation_Changed"
+                              AutomationProperties.Name="Flip upside down"/>
+                    <StackPanel Margin="0,0,16,0">
+                        <TextBlock Text="Flip upside down"/>
+                        <TextBlock Style="{StaticResource Description}"
+                                   Text="For a ceiling projector, together with mirroring. Works with the filters off too."/>
+                    </StackPanel>
+                </DockPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</Window>
