@@ -1,0 +1,104 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "6021438A-F2FE-4FAB-8823-F0743BA54C91",
+        "deviceName" : "iPhone Air",
+        "exportedFileName" : "C9AD1AC0-7B23-4768-92F7-5ECF19E5E094.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "keyboard_0_BEF43713-88DF-455B-8D7F-08EA88DD9CFC.png",
+        "timestamp" : 1798647710.953
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "6021438A-F2FE-4FAB-8823-F0743BA54C91",
+        "deviceName" : "iPhone Air",
+        "exportedFileName" : "7F05DD38-94B2-45DA-B93C-9AD7A8287605.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "remote_0_9D3B5C64-4466-49F2-A821-ED5EEAC33BC3.png",
+        "timestamp" : 1798647702.288
+      }
+    ],
+    "testIdentifier" : "PCRemoteUITests/test1Remote()",
+    "testIdentifierURL" : "test://com.apple.xcode/PCRemote/PCRemoteUITests/PCRemoteUITests/test1Remote"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "6021438A-F2FE-4FAB-8823-F0743BA54C91",
+        "deviceName" : "iPhone Air",
+        "exportedFileName" : "AB7556B3-19E3-4F8C-93E5-465B0604388E.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "send_0_59BB551D-A9D1-4E48-B71B-42295B17BD80.png",
+        "timestamp" : 1798647724.746
+      }
+    ],
+    "testIdentifier" : "PCRemoteUITests/test2Clipboard()",
+    "testIdentifierURL" : "test://com.apple.xcode/PCRemote/PCRemoteUITests/PCRemoteUITests/test2Clipboard"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "6021438A-F2FE-4FAB-8823-F0743BA54C91",
+        "deviceName" : "iPhone Air",
+        "exportedFileName" : "EB32817D-7F2A-44D1-8C00-B2BB70309E6A.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "share-files_0_D9122198-DC86-4AC2-A6A5-9F4EADEEEDE4.png",
+        "timestamp" : 1798647741.601
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "6021438A-F2FE-4FAB-8823-F0743BA54C91",
+        "deviceName" : "iPhone Air",
+        "exportedFileName" : "EC4C4363-3856-4854-B629-BF1B2D796C83.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "sheet--share-file_0_1CAA0A41-DE10-44D6-B126-648E70DC8DFB.png",
+        "timestamp" : 1798647737.883
+      }
+    ],
+    "testIdentifier" : "PCRemoteUITests/test3ShareFiles()",
+    "testIdentifierURL" : "test://com.apple.xcode/PCRemote/PCRemoteUITests/PCRemoteUITests/test3ShareFiles"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "6021438A-F2FE-4FAB-8823-F0743BA54C91",
+        "deviceName" : "iPhone Air",
+        "exportedFileName" : "7DD48052-E6B8-47AF-8802-E5CC1AA731BA.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "share-link_0_BFCD2C10-822E-4DFE-B0D9-B157F9A31221.png",
+        "timestamp" : 1798647756.949
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "6021438A-F2FE-4FAB-8823-F0743BA54C91",
+        "deviceName" : "iPhone Air",
+        "exportedFileName" : "D12D0DB2-82D5-43EF-8F7F-F9BA6E2E35B1.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "sheet--share-link_0_B938B34F-67A9-4B4A-9A3C-D2C141BE54A1.png",
+        "timestamp" : 1798647754.06
+      }
+    ],
+    "testIdentifier" : "PCRemoteUITests/test4ShareLink()",
+    "testIdentifierURL" : "test://com.apple.xcode/PCRemote/PCRemoteUITests/PCRemoteUITests/test4ShareLink"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "6021438A-F2FE-4FAB-8823-F0743BA54C91",
+        "deviceName" : "iPhone Air",
+        "exportedFileName" : "393F0401-BAC2-4614-9879-F0C89DB1E76E.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "connect_0_701F9077-8AAD-4A46-AC9C-B1C2263CF189.png",
+        "timestamp" : 1798647771.617
+      }
+    ],
+    "testIdentifier" : "PCRemoteUITests/test5Disconnect()",
+    "testIdentifierURL" : "test://com.apple.xcode/PCRemote/PCRemoteUITests/PCRemoteUITests/test5Disconnect"
+  }
+]

@@ -1,0 +1,708 @@
+Xcode 26.6
+Build version 17F113
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild build -project PCRemote.xcodeproj -scheme PCRemote -configuration Release -destination generic/platform=iOS -derivedDataPath /Users/runner/work/_temp/device CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'PCRemote' in project 'PCRemote'
+        ➜ Explicit dependency on target 'PCShare' in project 'PCRemote'
+    Target 'PCShare' in project 'PCRemote' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/runner/work/aloe/aloe/ios/App/Assets.xcassets /Users/runner/work/aloe/aloe/ios/Shared/Colors.xcassets
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: ca312df257527973fc9f7b3b2b057d7f
+Build description path: /Users/runner/work/_temp/device/Build/Intermediates.noindex/XCBuildData/ca312df257527973fc9f7b3b2b057d7f.xcbuilddata
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk /Users/runner/work/_temp/device/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+    cd /Users/runner/work/aloe/aloe/ios/PCRemote.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -o /Users/runner/work/_temp/device/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/_temp/device/Build/Products
+    cd /Users/runner/work/aloe/aloe/ios/PCRemote.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/device/Build/Products
+
+CreateBuildDirectory /Users/runner/work/_temp/device/Build/Intermediates.noindex
+    cd /Users/runner/work/aloe/aloe/ios/PCRemote.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/device/Build/Intermediates.noindex
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote-46a4436214064a9b3ce3f31699d799bf-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/aloe/aloe/ios/PCRemote.xcodeproj
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote-46a4436214064a9b3ce3f31699d799bf-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/_temp/device/Build/Products/Release-iphoneos
+    cd /Users/runner/work/aloe/aloe/ios/PCRemote.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/device/Build/Products/Release-iphoneos
+
+CreateBuildDirectory /Users/runner/work/_temp/device/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/aloe/aloe/ios/PCRemote.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/device/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/_temp/device/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/aloe/aloe/ios/PCRemote.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/device/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/_temp/device/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/aloe/aloe/ios/PCRemote.xcodeproj
+    builtin-create-build-directory /Users/runner/work/_temp/device/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare.hmap (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare.DependencyStaticMetadataFileList (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare.DependencyMetadataFileList (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-project-headers.hmap (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-own-target-headers.hmap (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-generated-files.hmap (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-all-target-headers.hmap (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-all-non-framework-target-headers.hmap (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare_const_extract_protocols.json (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.SwiftFileList (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.SwiftConstValuesFileList (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.LinkFileList (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare-OutputFileMap.json (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare-OutputFileMap.json
+
+MkDir /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /bin/mkdir -p /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote.hmap (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote.DependencyStaticMetadataFileList (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote.DependencyMetadataFileList (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-project-headers.hmap (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-own-target-headers.hmap (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-generated-files.hmap (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-all-target-headers.hmap (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-all-non-framework-target-headers.hmap (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote_const_extract_protocols.json (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.SwiftFileList (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.SwiftConstValuesFileList (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.LinkFileList (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote-OutputFileMap.json (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    write-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote-OutputFileMap.json
+
+MkDir /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/PlugIns (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /bin/mkdir -p /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/PlugIns
+
+MkDir /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /bin/mkdir -p /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app
+
+MkDir /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_output/unthinned (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /bin/mkdir -p /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_output/unthinned
+
+MkDir /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_output/thinned (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /bin/mkdir -p /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/runner/work/aloe/aloe/ios/Shared/Colors.xcassets (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/aloe/aloe/ios/Shared/Colors.xcassets --compile /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_generated_info.plist --accent-color Accent --compress-pngs --enable-on-demand-resources NO --standalone-icon-behavior all --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 16.0 --platform iphoneos --bundle-identifier io.github.tobikow.pcremote.share --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CopyStringsFile /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/pl.lproj/Localizable.strings /Users/runner/work/aloe/aloe/ios/Shared/pl.lproj/Localizable.strings (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/pl.lproj -- /Users/runner/work/aloe/aloe/ios/Shared/pl.lproj/Localizable.strings
+/Users/runner/work/aloe/aloe/ios/Shared/pl.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'PCShare' from project 'PCRemote')
+
+CopyStringsFile /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/pl.lproj/InfoPlist.strings /Users/runner/work/aloe/aloe/ios/Share/pl.lproj/InfoPlist.strings (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-copyStrings --validate --outputencoding binary --outfilename InfoPlist.strings --outdir /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/pl.lproj -- /Users/runner/work/aloe/aloe/ios/Share/pl.lproj/InfoPlist.strings
+/Users/runner/work/aloe/aloe/ios/Share/pl.lproj/InfoPlist.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'PCShare' from project 'PCRemote')
+
+CopyStringsFile /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/en.lproj/Localizable.strings /Users/runner/work/aloe/aloe/ios/Shared/en.lproj/Localizable.strings (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/en.lproj -- /Users/runner/work/aloe/aloe/ios/Shared/en.lproj/Localizable.strings
+/Users/runner/work/aloe/aloe/ios/Shared/en.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'PCShare' from project 'PCRemote')
+
+CompileAssetCatalogVariant thinned /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex /Users/runner/work/aloe/aloe/ios/Shared/Colors.xcassets (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/aloe/aloe/ios/Shared/Colors.xcassets --compile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_generated_info.plist_thinned --accent-color Accent --compress-pngs --enable-on-demand-resources NO --standalone-icon-behavior all --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 16.0 --platform iphoneos
+/* com.apple.actool.compilation-results */
+/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver PCShare normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PCShare -O -whole-module-optimization @/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -swift-version 5 -I /Users/runner/work/_temp/device/Build/Products/Release-iphoneos -F /Users/runner/work/_temp/device/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/device/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/device/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-generated-files.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-project-headers.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare-Swift.h -working-directory /Users/runner/work/aloe/aloe/ios -no-emit-module-separately-wmo
+
+SwiftDriver\ Compilation PCShare normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PCShare -O -whole-module-optimization @/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -swift-version 5 -I /Users/runner/work/_temp/device/Build/Products/Release-iphoneos -F /Users/runner/work/_temp/device/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/device/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/device/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-generated-files.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-project-headers.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare-Swift.h -working-directory /Users/runner/work/aloe/aloe/ios -no-emit-module-separately-wmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_AvailabilityInternal-9J32VMPRGBXIJWNT9H8BY8AI4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/SwiftShims-CSYSK793MILP2KA3TZCWHDVU3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/ptrcheck-DBMXJR2VNAACL04FUE6RA4EKF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stdarg-DI469Q7JA95TR72HPEBPS5YFW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_SwiftConcurrencyShims-55RI7FZXEHFGGFE9Z7QR183GN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_float-CW2VJQP486J6BY6H6O3GR57J3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/DeveloperToolsSupport-41E48E85D10VCP3AHTTH6LJSA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_DarwinFoundation1-3UKOXEQGSGO2FU1FMV1HYXL4B.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/ptrauth-4DKY7SCVA2X68LF4BK76SG2AF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stddef-6BX3BRJVJ48V1XWH59AMCT9M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_limits-7TF43T7VFJOI777XCUY1BXOT4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stdbool-BZKMHFDX6O4QRTIAIVVDZ6DOC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_DarwinFoundation2-F1HCM20QV2H8QO6YQRGSSN42Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/sys_types-6KC8RUDETVGJRI1RQ48WGK8GW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stdint-94M9XHK1DUDM8L2ORLWYU09YZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_tgmath-3Q29B8046JWD3G000KM6IBXQS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_DarwinFoundation3-8IYPDWQ9SRFY5P45VNV1UR4QU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stdatomic-DCY683VC8V8ZYTTAXEN7WVN3H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_intrinsics-AS8JUMGUJLM8Y5ZNNAWJF83S1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_inttypes-A0OJ9EZWUQ2RF1AFQ4R9FTOBH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Darwin-A4VXKFZ55LT96WRF0XQPNI8BN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/simd-4GTJZWCBB5K8O88BLY2IPJOSM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/MachO-EK1ES0LOBIDV15AGPIKZ14E49.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/ObjectiveC-307FCH9OEBH47U8FSC2Q4VAO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/os_object-1A2G5GMSRAXTA9HE0KHKILRF5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/os_workgroup-EP1FI5LESCBQ8YM3ZLDWNSU92.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Spatial-EP3E4EVZSFPGGE18KEI4O8FEI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Dispatch-1QVBER0CSNOW0CLW9V3GN1AR5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreFoundation-EGYE2V5KXONEZ8J9AR3E86XEO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/XPC-DEQ2N50M8T54E2JHPIL206BAY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreGraphics-Z6ZJSBY18A462YG0ISBH6UL8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Security-DNV6IB2DMGPJGN0PGW6CYST5I.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CFNetwork-DB2ZVRMS30NO34TGBZG47NM14.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreText-3KYNPZTD7E62RYO2C3S8SESY6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/ImageIO-6EKIB5L74FWLXC80GK1HQ6ZFC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/os-8636895CR8VW2ZEVGD67SW3HN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Foundation-2O4KILG42T1KF5QS3C73LR1AE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreTransferable-3S2AC80HDXQ54N5O206TJ4560.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/UserNotifications-8QFNMA8Z3M25T6YG5IQCI3WQJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/UIUtilities-5FO7X8NVQBUHY0MTK36ZUNTLD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/IOSurface-9OM9CCBIJR92B6JX11QWR5LPH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/FileProvider-83KCMXJWX62P5M299GH7WS8GZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Accessibility-18BCX41Z9YSKGKOIJSDJ5ZOYM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/DataDetection-8Y2L7BYFKKDC68OK82LXLDKU0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Symbols-AZV1PY6S7LTM6JO29LV4YRND4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreData-4V7IGG76003BIJZ994F4VNWNA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/UniformTypeIdentifiers-2BYOF6OYPJPJNWR4NNRM6X657.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Metal-EX7P6IT4Q1V6C1A2VHK7AIGK8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/OpenGLES-EL6WE84IWFOSMEP2T6UQLSTU7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/OSLog-6P7F0NM3D4OC4RVVRP4Q2XD8E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreVideo-D340L8BGA44R5S1BUO1BCIOGG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/QuartzCore-5436GNVEAK6PBSRW9H78V8OKZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreImage-24ZLHJJAK5XBS6KM8OOQ254JZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/SwiftUICore-6TKX8U0DV2WPSUYLCS0KCJ4G4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/UIKit-1FOLE84DBAORDK0P60E8WC6VO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/SwiftUI-A0FMEUV5S5U1HQQZVI7NE39CT.pcm
+
+SwiftCompile normal arm64 Compiling\ Brand.swift,\ PC.swift,\ PCClient.swift,\ ShareModel.swift,\ ShareView.swift,\ ShareViewController.swift,\ TemporaryFile.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/aloe/aloe/ios/Shared/Brand.swift /Users/runner/work/aloe/aloe/ios/Shared/PC.swift /Users/runner/work/aloe/aloe/ios/Shared/PCClient.swift /Users/runner/work/aloe/aloe/ios/Share/ShareModel.swift /Users/runner/work/aloe/aloe/ios/Share/ShareView.swift /Users/runner/work/aloe/aloe/ios/Share/ShareViewController.swift /Users/runner/work/aloe/aloe/ios/Shared/TemporaryFile.swift /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources/GeneratedAssetSymbols.swift /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreData.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Users/runner/work/_temp/device/ModuleCache.noindex/FileProvider-83KCMXJWX62P5M299GH7WS8GZ.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_inttypes-A0OJ9EZWUQ2RF1AFQ4R9FTOBH.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Darwin-A4VXKFZ55LT96WRF0XQPNI8BN.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stdbool-BZKMHFDX6O4QRTIAIVVDZ6DOC.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreText-3KYNPZTD7E62RYO2C3S8SESY6.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/ptrauth-4DKY7SCVA2X68LF4BK76SG2AF.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreGraphics-Z6ZJSBY18A462YG0ISBH6UL8.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stdint-94M9XHK1DUDM8L2ORLWYU09YZ.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/os_object-1A2G5GMSRAXTA9HE0KHKILRF5.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreImage-24ZLHJJAK5XBS6KM8OOQ254JZ.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Spatial-EP3E4EVZSFPGGE18KEI4O8FEI.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/os_workgroup-EP1FI5LESCBQ8YM3ZLDWNSU92.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stdatomic-DCY683VC8V8ZYTTAXEN7WVN3H.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreVideo-D340L8BGA44R5S1BUO1BCIOGG.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/OSLog-6P7F0NM3D4OC4RVVRP4Q2XD8E.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/UserNotifications-8QFNMA8Z3M25T6YG5IQCI3WQJ.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_DarwinFoundation1-3UKOXEQGSGO2FU1FMV1HYXL4B.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/sys_types-6KC8RUDETVGJRI1RQ48WGK8GW.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/os-8636895CR8VW2ZEVGD67SW3HN.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Accessibility-18BCX41Z9YSKGKOIJSDJ5ZOYM.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_SwiftConcurrencyShims-55RI7FZXEHFGGFE9Z7QR183GN.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/ImageIO-6EKIB5L74FWLXC80GK1HQ6ZFC.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stddef-6BX3BRJVJ48V1XWH59AMCT9M.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_DarwinFoundation2-F1HCM20QV2H8QO6YQRGSSN42Z.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/ObjectiveC-307FCH9OEBH47U8FSC2Q4VAO.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/OpenGLES-EL6WE84IWFOSMEP2T6UQLSTU7.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/ptrcheck-DBMXJR2VNAACL04FUE6RA4EKF.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_DarwinFoundation3-8IYPDWQ9SRFY5P45VNV1UR4QU.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_tgmath-3Q29B8046JWD3G000KM6IBXQS.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/XPC-DEQ2N50M8T54E2JHPIL206BAY.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/SwiftShims-CSYSK793MILP2KA3TZCWHDVU3.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/SwiftUICore-6TKX8U0DV2WPSUYLCS0KCJ4G4.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/UIKit-1FOLE84DBAORDK0P60E8WC6VO.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/UniformTypeIdentifiers-2BYOF6OYPJPJNWR4NNRM6X657.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Foundation-2O4KILG42T1KF5QS3C73LR1AE.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Security-DNV6IB2DMGPJGN0PGW6CYST5I.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/UIUtilities-5FO7X8NVQBUHY0MTK36ZUNTLD.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/simd-4GTJZWCBB5K8O88BLY2IPJOSM.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreData-4V7IGG76003BIJZ994F4VNWNA.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CFNetwork-DB2ZVRMS30NO34TGBZG47NM14.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Symbols-AZV1PY6S7LTM6JO29LV4YRND4.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_limits-7TF43T7VFJOI777XCUY1BXOT4.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_AvailabilityInternal-9J32VMPRGBXIJWNT9H8BY8AI4.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Dispatch-1QVBER0CSNOW0CLW9V3GN1AR5.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Metal-EX7P6IT4Q1V6C1A2VHK7AIGK8.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/SwiftUI-A0FMEUV5S5U1HQQZVI7NE39CT.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/IOSurface-9OM9CCBIJR92B6JX11QWR5LPH.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/DeveloperToolsSupport-41E48E85D10VCP3AHTTH6LJSA.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stdarg-DI469Q7JA95TR72HPEBPS5YFW.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/MachO-EK1ES0LOBIDV15AGPIKZ14E49.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_float-CW2VJQP486J6BY6H6O3GR57J3.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreFoundation-EGYE2V5KXONEZ8J9AR3E86XEO.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/QuartzCore-5436GNVEAK6PBSRW9H78V8OKZ.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_intrinsics-AS8JUMGUJLM8Y5ZNNAWJF83S1.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/DataDetection-8Y2L7BYFKKDC68OK82LXLDKU0.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreTransferable-3S2AC80HDXQ54N5O206TJ4560.pcm /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare-dependencies-1.json (in target 'PCShare' from project 'PCRemote')
+CompileSwift normal arm64 (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    
+
+LinkAssetCatalog /Users/runner/work/aloe/aloe/ios/Shared/Colors.xcassets (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-linkAssetCatalog --thinned /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex --plist-output /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/Assets.car (in target 'PCShare' from project 'PCRemote')
+
+ProcessInfoPlistFile /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/Info.plist /Users/runner/work/aloe/aloe/ios/Share/Info.plist (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-infoPlistUtility /Users/runner/work/aloe/aloe/ios/Share/Info.plist -producttype com.apple.product-type.app-extension -expandbuildsettings -format binary -platform iphoneos -additionalcontentfile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/assetcatalog_generated_info.plist -requiredArchitecture arm64 -o /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/Info.plist
+
+SwiftDriverJobDiscovery normal arm64 Compiling Brand.swift, PC.swift, PCClient.swift, ShareModel.swift, ShareView.swift, ShareViewController.swift, TemporaryFile.swift, GeneratedAssetSymbols.swift (in target 'PCShare' from project 'PCRemote')
+
+SwiftDriver\ Compilation\ Requirements PCShare normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PCShare -O -whole-module-optimization @/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -Xfrontend -serialize-debugging-options -application-extension -swift-version 5 -I /Users/runner/work/_temp/device/Build/Products/Release-iphoneos -F /Users/runner/work/_temp/device/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/device/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/device/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-generated-files.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare-project-headers.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare-Swift.h -working-directory /Users/runner/work/aloe/aloe/ios -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources/PCShare-Swift.h /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare-Swift.h (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare-Swift.h -o /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/DerivedSources/PCShare-Swift.h
+
+Copy /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.swiftmodule (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.swiftmodule /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.swiftdoc (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.swiftdoc /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.abi.json (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.abi.json /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.swiftsourceinfo (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.swiftsourceinfo /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+Ld /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/PCShare normal (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -Os -L/Users/runner/work/_temp/device/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/_temp/device/Build/Products/Release-iphoneos -F/Users/runner/work/_temp/device/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/_temp/device/Build/Products/Release-iphoneos -filelist /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/../../Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare_dependency_info.dat -e _NSExtensionMain -fapplication-extension -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.swiftmodule @/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare-linker-args.resp -o /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/PCShare
+
+MkDir /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_output/thinned (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /bin/mkdir -p /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_output/thinned
+
+MkDir /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_output/unthinned (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /bin/mkdir -p /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_output/unthinned
+
+GenerateAssetSymbols /Users/runner/work/aloe/aloe/ios/App/Assets.xcassets /Users/runner/work/aloe/aloe/ios/Shared/Colors.xcassets (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/aloe/aloe/ios/App/Assets.xcassets /Users/runner/work/aloe/aloe/ios/Shared/Colors.xcassets --compile /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color Accent --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 16.0 --platform iphoneos --bundle-identifier io.github.tobikow.pcremote --generate-swift-asset-symbol-extensions NO --generate-swift-asset-symbols /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources/GeneratedAssetSymbols.h
+/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CompileAssetCatalogVariant thinned /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app /Users/runner/work/aloe/aloe/ios/App/Assets.xcassets /Users/runner/work/aloe/aloe/ios/Shared/Colors.xcassets (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/actool /Users/runner/work/aloe/aloe/ios/App/Assets.xcassets /Users/runner/work/aloe/aloe/ios/Shared/Colors.xcassets --compile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color Accent --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 16.0 --platform iphoneos
+/* com.apple.actool.compilation-results */
+/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver PCRemote normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PCRemote -O -whole-module-optimization @/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/_temp/device/Build/Products/Release-iphoneos -F /Users/runner/work/_temp/device/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/device/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/device/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-generated-files.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-project-headers.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote-Swift.h -working-directory /Users/runner/work/aloe/aloe/ios -no-emit-module-separately-wmo
+
+GenerateDSYMFile /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex.dSYM /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/PCShare (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/PCShare -o /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex.dSYM
+
+SwiftDriver\ Compilation PCRemote normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PCRemote -O -whole-module-optimization @/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/_temp/device/Build/Products/Release-iphoneos -F /Users/runner/work/_temp/device/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/device/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/device/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-generated-files.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-project-headers.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote-Swift.h -working-directory /Users/runner/work/aloe/aloe/ios -no-emit-module-separately-wmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/SwiftShims-6A7KI9EKAOPWCYW91TSP50318.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/ptrauth-ANQASRM6LTKILT2B8F47PBRG6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_float-B70OUH1BV0U6CS3SDVRALBDWW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/ptrcheck-CQJSO0O9S8F7L3U2TA2U3OVPT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/DeveloperToolsSupport-9NVW0Y6SERTVYL6FN7TMAGXCF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_AvailabilityInternal-3E8I6QJNJ5U1XIEB6T1TD0975.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_SwiftConcurrencyShims-5JL7LKTXKGKHQY1PIAYG2MDAZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stdarg-CTL2L50BYE9KKHQXFVOAMW97M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_DarwinFoundation1-4WZVZSAI5E1LBRGVBS8KZCTGW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stdbool-9WYFVC7PG183GPS8IB288UGQZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stddef-5VD2V0LP73TXZN14MC10HFXSW.pcm
+
+ExtractAppIntentsMetadata (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.sBjI2Y/Metal.xctoolchain --module-name PCShare --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 16.0 --bundle-identifier io.github.tobikow.pcremote.share --output /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex --target-triple arm64-apple-ios16.0 --binary-file /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/PCShare --dependency-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare_dependency_info.dat --stringsdata-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.SwiftFileList --metadata-file-list /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/Objects-normal/arm64/PCShare.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-30 16:17:15.809 appintentsmetadataprocessor[2022:9244] Starting appintentsmetadataprocessor export
+2026-12-30 16:17:15.817 appintentsmetadataprocessor[2022:9244] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_limits-6HDM3BLHAN49NHCV2W4YLJF3A.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_DarwinFoundation2-4WBK3IO8G4Y43NXQCG8RZ9WA5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/ExtensionFoundation-9BZA6OCYCCJ4Q7C1K551620IE.pcm
+
+AppIntentsSSUTraining (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/Info.plist --temp-dir-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/ssu --bundle-id io.github.tobikow.pcremote.share --product-path /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex --extracted-metadata-path /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/Metadata.appintents --metadata-file-list /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCShare.build/PCShare.DependencyMetadataFileList --source-file /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex/Info.plist --archive-ssu-assets
+2026-12-30 16:17:15.969 appintentsnltrainingprocessor[2026:9260] Parsing options for appintentsnltrainingprocessor
+2026-12-30 16:17:15.970 appintentsnltrainingprocessor[2026:9260] Starting AppIntents SSU YAML Generation
+2026-12-30 16:17:15.974 appintentsnltrainingprocessor[2026:9260] No AppShortcuts found - Skipping.
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stdint-342JEFR0VMOY94DFCJ6ONCQN3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_tgmath-34RJ9R23R0X4IQRD1ETH3SMW0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/sys_types-8MS6GL5A7TXVN5XXWANRULRHL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stdatomic-D8TZPPC3BM734EPNGUXO6PXEC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_DarwinFoundation3-1FADNDDHD74V1001FMY1ZWNDZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_intrinsics-F1H88TZYFNT6VQY195T4SW88D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_inttypes-8LNDAUZ7W5QY9UN0IFFZQJOKE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Darwin-3VS93Y8AQAV8NS52C9JKMCBCB.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/simd-38QYGL7XCUGM6OTCWOW2KGBVH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/MachO-DEGSU9ZJ4TUAXY1IK4VPAFT4C.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/ObjectiveC-CABGXTKJO80RCI8LP3A31L7JT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/os_object-CHO9LGR8YHETEND89RXM9TDGM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/os_workgroup-45I4WC8RL55M6TWPP0ZL1AYAW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Spatial-DDT7A27873DI1J5AJPLSKL7X7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Dispatch-BR1YDOPORSJRO1OT86W3V8VMK.pcm
+
+LinkAssetCatalog /Users/runner/work/aloe/aloe/ios/App/Assets.xcassets /Users/runner/work/aloe/aloe/ios/Shared/Colors.xcassets (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-linkAssetCatalog --thinned /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app --plist-output /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/AppIcon60x60@2x.png (in target 'PCRemote' from project 'PCRemote')
+note: Emplaced /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/Assets.car (in target 'PCRemote' from project 'PCRemote')
+note: Emplaced /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/AppIcon76x76@2x~ipad.png (in target 'PCRemote' from project 'PCRemote')
+
+RegisterExecutionPolicyException /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-RegisterExecutionPolicyException /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex
+
+Touch /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex (in target 'PCShare' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /usr/bin/touch -c /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex
+
+CopyStringsFile /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/pl.lproj/Localizable.strings /Users/runner/work/aloe/aloe/ios/Shared/pl.lproj/Localizable.strings (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/pl.lproj -- /Users/runner/work/aloe/aloe/ios/Shared/pl.lproj/Localizable.strings
+/Users/runner/work/aloe/aloe/ios/Shared/pl.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'PCRemote' from project 'PCRemote')
+
+CopyStringsFile /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/pl.lproj/InfoPlist.strings /Users/runner/work/aloe/aloe/ios/App/pl.lproj/InfoPlist.strings (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-copyStrings --validate --outputencoding binary --outfilename InfoPlist.strings --outdir /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/pl.lproj -- /Users/runner/work/aloe/aloe/ios/App/pl.lproj/InfoPlist.strings
+/Users/runner/work/aloe/aloe/ios/App/pl.lproj/InfoPlist.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'PCRemote' from project 'PCRemote')
+
+CopyStringsFile /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/en.lproj/Localizable.strings /Users/runner/work/aloe/aloe/ios/Shared/en.lproj/Localizable.strings (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-copyStrings --validate --outputencoding binary --outfilename Localizable.strings --outdir /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/en.lproj -- /Users/runner/work/aloe/aloe/ios/Shared/en.lproj/Localizable.strings
+/Users/runner/work/aloe/aloe/ios/Shared/en.lproj/Localizable.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'PCRemote' from project 'PCRemote')
+
+CopyStringsFile /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/en.lproj/InfoPlist.strings /Users/runner/work/aloe/aloe/ios/App/en.lproj/InfoPlist.strings (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-copyStrings --validate --outputencoding binary --outfilename InfoPlist.strings --outdir /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/en.lproj -- /Users/runner/work/aloe/aloe/ios/App/en.lproj/InfoPlist.strings
+/Users/runner/work/aloe/aloe/ios/App/en.lproj/InfoPlist.strings:1:1: note: detected encoding of input file as Unicode (UTF-8) (in target 'PCRemote' from project 'PCRemote')
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreFoundation-4WN3CA719K24W3B61Z54WSO8X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/XPC-E2HVIX7XI1JTVLCFQIOD4DOT5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/dnssd-82VQFQG9HRK1LRKUFTKJUXJ3G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/os-7JFMXUHMFCFEI19E4YQB0OO23.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreAudioTypes-6MW5WR7QKNPY42LDO1IOLOFVN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Security-923U5I1BZTZVH6NO6KQYUWNG7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CFNetwork-ANNI7KPTPWXEWBIGZWN8W43MQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreGraphics-ER9B3RL4DX4ESDO5I25KA96P5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreAudio-27BVX6MXH38GZ7ODYWJXO97LF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Foundation-5UGXPXDDIKEXSILPLDCAPSQA5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreText-E7508GUQR8VIJ8ORGYRNKHZ3W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/ImageIO-EN4G9GPLRRMVPCVZNZY2S9VMG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/UIUtilities-2HFDNTE2L99ZY37T3R43JLEHR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/OSLog-9JKPAQCHU1R6B2TUB4ON41KT3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/IOSurface-76MCKPPNJGE6POU1Y85WZVQXY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Symbols-6PWRPT0LV1HGGT7WE0MY4A1FF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Network-55TMWCFQYXT1L3AIXTQXTR5QD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreTransferable-DO4Q0XX0JG9N0E76H54PCPSE9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Accessibility-9CZWQCGKL0R77OA7ZZY4XDMRR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/OpenGLES-CU3CASTYAC7N1S5NTB71DNJ4T.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/UserNotifications-CG4ES5HIV7QJ57RZ5NK9UZ2RS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/_LocationEssentials-8VHF6O4RJ4K79PWWD1NIUIQPY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/DataDetection-73MQ1CVJV6U8FCPBMEW0UTKAL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/AVRouting-6S93VQ5T0PYBCFM16Q8I5RS1J.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreData-1A4Y3069JVC2B8FNROW87OO8Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreLocation-LIWWI8JCQZOZW0A2LNDQNHX9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/FileProvider-8XXVI9DFCCTLX8DUPK115KX00.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Metal-BXOQA99PXX8061K8ULP3NXYTK.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreMIDI-8PP1CSNK3MODT1NLKKWFRAEL4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/UniformTypeIdentifiers-5Z8HG5JR9PNV64PK31Q8DZGOC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/AudioToolbox-5ZV893B87I51BFF76RYQ81MET.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreVideo-MGQ1AWO4UOREGKUK9LTFZRH1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreImage-52PF012D1XAUNXEKQF5LJO1H4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/QuartzCore-3V7FE5FMH06J2FLRFKUP03ST4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/CoreMedia-8KW3GDPI8IFD07NBXOODEZYS5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/SwiftUICore-9OKR8TP29NNLBOC7Z8BLDAB0K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/UIKit-6322OUCDYTJZMD81E0AJN4YDO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/MediaToolbox-COUYQM6TXOBVE31ZEQVGU5G9H.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/AVFAudio-84I4AURBI7GPOPF6CJ86ZSVOQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/AVFoundation-9DP6770HH3SU59BQJSTFWFD6X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/Photos-7ZUOXP64QOX7LN0XEC4STRU01.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/PhotosUI-47RUT574W75X9LKL0WRZ1I1EI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/_temp/device/ModuleCache.noindex/SwiftUI-2EEGVEPVY7AH0DOCLNUOB7HC9.pcm
+
+SwiftCompile normal arm64 Compiling\ AppModel.swift,\ Brand.swift,\ ConnectView.swift,\ PC.swift,\ PCClient.swift,\ PCRemoteApp.swift,\ RemoteView.swift,\ ScannerView.swift,\ SendView.swift,\ ShareSheetForTests.swift,\ TemporaryFile.swift,\ Touchpad.swift,\ GeneratedAssetSymbols.swift /Users/runner/work/aloe/aloe/ios/App/AppModel.swift /Users/runner/work/aloe/aloe/ios/Shared/Brand.swift /Users/runner/work/aloe/aloe/ios/App/ConnectView.swift /Users/runner/work/aloe/aloe/ios/Shared/PC.swift /Users/runner/work/aloe/aloe/ios/Shared/PCClient.swift /Users/runner/work/aloe/aloe/ios/App/PCRemoteApp.swift /Users/runner/work/aloe/aloe/ios/App/RemoteView.swift /Users/runner/work/aloe/aloe/ios/App/ScannerView.swift /Users/runner/work/aloe/aloe/ios/App/SendView.swift /Users/runner/work/aloe/aloe/ios/App/ShareSheetForTests.swift /Users/runner/work/aloe/aloe/ios/Shared/TemporaryFile.swift /Users/runner/work/aloe/aloe/ios/App/Touchpad.swift /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources/GeneratedAssetSymbols.swift /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreMIDI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Synchronization.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_PhotosUI_SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AVFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Distributed.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/LightweightCodeRequirements.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AudioToolbox.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/PhotosUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Photos.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreLocation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/ExtensionFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/AVFAudio.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/Network.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreMedia.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreAudio.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/CoreData.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/26.5/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_limits-6HDM3BLHAN49NHCV2W4YLJF3A.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/AVFAudio-84I4AURBI7GPOPF6CJ86ZSVOQ.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreVideo-MGQ1AWO4UOREGKUK9LTFZRH1.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stdarg-CTL2L50BYE9KKHQXFVOAMW97M.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_DarwinFoundation3-1FADNDDHD74V1001FMY1ZWNDZ.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_DarwinFoundation1-4WZVZSAI5E1LBRGVBS8KZCTGW.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/simd-38QYGL7XCUGM6OTCWOW2KGBVH.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_LocationEssentials-8VHF6O4RJ4K79PWWD1NIUIQPY.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreFoundation-4WN3CA719K24W3B61Z54WSO8X.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/MediaToolbox-COUYQM6TXOBVE31ZEQVGU5G9H.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Spatial-DDT7A27873DI1J5AJPLSKL7X7.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stdatomic-D8TZPPC3BM734EPNGUXO6PXEC.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreAudio-27BVX6MXH38GZ7ODYWJXO97LF.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreLocation-LIWWI8JCQZOZW0A2LNDQNHX9.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/os_object-CHO9LGR8YHETEND89RXM9TDGM.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_SwiftConcurrencyShims-5JL7LKTXKGKHQY1PIAYG2MDAZ.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/SwiftShims-6A7KI9EKAOPWCYW91TSP50318.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/UIUtilities-2HFDNTE2L99ZY37T3R43JLEHR.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/os-7JFMXUHMFCFEI19E4YQB0OO23.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Darwin-3VS93Y8AQAV8NS52C9JKMCBCB.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Network-55TMWCFQYXT1L3AIXTQXTR5QD.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stddef-5VD2V0LP73TXZN14MC10HFXSW.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/UIKit-6322OUCDYTJZMD81E0AJN4YDO.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreGraphics-ER9B3RL4DX4ESDO5I25KA96P5.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/FileProvider-8XXVI9DFCCTLX8DUPK115KX00.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/IOSurface-76MCKPPNJGE6POU1Y85WZVQXY.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stdint-342JEFR0VMOY94DFCJ6ONCQN3.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Symbols-6PWRPT0LV1HGGT7WE0MY4A1FF.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/MachO-DEGSU9ZJ4TUAXY1IK4VPAFT4C.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreTransferable-DO4Q0XX0JG9N0E76H54PCPSE9.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/ptrcheck-CQJSO0O9S8F7L3U2TA2U3OVPT.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreMIDI-8PP1CSNK3MODT1NLKKWFRAEL4.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/ptrauth-ANQASRM6LTKILT2B8F47PBRG6.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/ObjectiveC-CABGXTKJO80RCI8LP3A31L7JT.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreText-E7508GUQR8VIJ8ORGYRNKHZ3W.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/OpenGLES-CU3CASTYAC7N1S5NTB71DNJ4T.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/UserNotifications-CG4ES5HIV7QJ57RZ5NK9UZ2RS.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/QuartzCore-3V7FE5FMH06J2FLRFKUP03ST4.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Security-923U5I1BZTZVH6NO6KQYUWNG7.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Metal-BXOQA99PXX8061K8ULP3NXYTK.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_float-B70OUH1BV0U6CS3SDVRALBDWW.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/UniformTypeIdentifiers-5Z8HG5JR9PNV64PK31Q8DZGOC.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/SwiftUICore-9OKR8TP29NNLBOC7Z8BLDAB0K.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/DataDetection-73MQ1CVJV6U8FCPBMEW0UTKAL.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_stdbool-9WYFVC7PG183GPS8IB288UGQZ.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_AvailabilityInternal-3E8I6QJNJ5U1XIEB6T1TD0975.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/XPC-E2HVIX7XI1JTVLCFQIOD4DOT5.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreData-1A4Y3069JVC2B8FNROW87OO8Z.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/AVFoundation-9DP6770HH3SU59BQJSTFWFD6X.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Foundation-5UGXPXDDIKEXSILPLDCAPSQA5.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Dispatch-BR1YDOPORSJRO1OT86W3V8VMK.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Photos-7ZUOXP64QOX7LN0XEC4STRU01.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreAudioTypes-6MW5WR7QKNPY42LDO1IOLOFVN.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/AudioToolbox-5ZV893B87I51BFF76RYQ81MET.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CFNetwork-ANNI7KPTPWXEWBIGZWN8W43MQ.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/AVRouting-6S93VQ5T0PYBCFM16Q8I5RS1J.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_inttypes-8LNDAUZ7W5QY9UN0IFFZQJOKE.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_tgmath-34RJ9R23R0X4IQRD1ETH3SMW0.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreMedia-8KW3GDPI8IFD07NBXOODEZYS5.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_DarwinFoundation2-4WBK3IO8G4Y43NXQCG8RZ9WA5.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/_Builtin_intrinsics-F1H88TZYFNT6VQY195T4SW88D.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/Accessibility-9CZWQCGKL0R77OA7ZZY4XDMRR.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/dnssd-82VQFQG9HRK1LRKUFTKJUXJ3G.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/os_workgroup-45I4WC8RL55M6TWPP0ZL1AYAW.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/ExtensionFoundation-9BZA6OCYCCJ4Q7C1K551620IE.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/ImageIO-EN4G9GPLRRMVPCVZNZY2S9VMG.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/CoreImage-52PF012D1XAUNXEKQF5LJO1H4.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/OSLog-9JKPAQCHU1R6B2TUB4ON41KT3.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/DeveloperToolsSupport-9NVW0Y6SERTVYL6FN7TMAGXCF.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/sys_types-8MS6GL5A7TXVN5XXWANRULRHL.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/SwiftUI-2EEGVEPVY7AH0DOCLNUOB7HC9.pcm /Users/runner/work/_temp/device/ModuleCache.noindex/PhotosUI-47RUT574W75X9LKL0WRZ1I1EI.pcm /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote-dependencies-1.json (in target 'PCRemote' from project 'PCRemote')
+
+CompileSwift normal arm64 (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling AppModel.swift, Brand.swift, ConnectView.swift, PC.swift, PCClient.swift, PCRemoteApp.swift, RemoteView.swift, ScannerView.swift, SendView.swift, ShareSheetForTests.swift, TemporaryFile.swift, Touchpad.swift, GeneratedAssetSymbols.swift (in target 'PCRemote' from project 'PCRemote')
+
+SwiftDriver\ Compilation\ Requirements PCRemote normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PCRemote -O -whole-module-optimization @/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -target arm64-apple-ios16.0 -g -module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/_temp/device/Build/Products/Release-iphoneos -F /Users/runner/work/_temp/device/Build/Products/Release-iphoneos -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /Users/runner/work/_temp/device/SDKStatCaches.noindex/iphoneos26.5-23F81a-688ef53f1462e2c8f657fdc38a81448fee66e23052a0157c865c76b268046726.sdkstatcache -output-file-map /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/_temp/device/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/_temp/device/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-generated-files.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-own-target-headers.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote-project-headers.hmap -Xcc -I/Users/runner/work/_temp/device/Build/Products/Release-iphoneos/include -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote-Swift.h -working-directory /Users/runner/work/aloe/aloe/ios -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources/PCRemote-Swift.h /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote-Swift.h (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote-Swift.h -o /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/DerivedSources/PCRemote-Swift.h
+
+Copy /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.swiftmodule/arm64-apple-ios.swiftdoc /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.swiftdoc (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.swiftdoc /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.swiftmodule/arm64-apple-ios.swiftmodule /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.swiftmodule (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.swiftmodule /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.swiftmodule/arm64-apple-ios.swiftmodule
+
+Copy /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.swiftmodule/arm64-apple-ios.abi.json /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.abi.json (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.abi.json /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.swiftsourceinfo (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.swiftsourceinfo /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo
+
+Ld /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/PCRemote normal (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios16.0 -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk -Os -L/Users/runner/work/_temp/device/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -L/Users/runner/work/_temp/device/Build/Products/Release-iphoneos -F/Users/runner/work/_temp/device/Build/Intermediates.noindex/EagerLinkingTBDs/Release-iphoneos -F/Users/runner/work/_temp/device/Build/Products/Release-iphoneos -filelist /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.LinkFileList -Xlinker -rpath -Xlinker /usr/lib/swift -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote_lto.o -Xlinker -dependency_info -Xlinker /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.swiftmodule @/Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote-linker-args.resp -o /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/PCRemote
+
+Copy /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/PlugIns/PCShare.appex /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks -remove-static-executable /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCShare.appex /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/PlugIns
+
+ProcessInfoPlistFile /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/Info.plist /Users/runner/work/aloe/aloe/ios/App/Info.plist (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-infoPlistUtility /Users/runner/work/aloe/aloe/ios/App/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -additionalcontentfile /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/assetcatalog_generated_info.plist -scanforprivacyfile /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/PlugIns/PCShare.appex -requiredArchitecture arm64 -o /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/Info.plist
+
+ExtractAppIntentsMetadata (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.sBjI2Y/Metal.xctoolchain --module-name PCRemote --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 16.0 --bundle-identifier io.github.tobikow.pcremote --output /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app --target-triple arm64-apple-ios16.0 --binary-file /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/PCRemote --dependency-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote_dependency_info.dat --stringsdata-file /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.SwiftFileList --metadata-file-list /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/Objects-normal/arm64/PCRemote.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-30 16:17:23.632 appintentsmetadataprocessor[2618:10650] Starting appintentsmetadataprocessor export
+2026-12-30 16:17:23.635 appintentsmetadataprocessor[2618:10650] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/PCRemote --scan-folder /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/Frameworks --scan-folder /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/PlugIns --scan-folder /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/SystemExtensions --scan-folder /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/Extensions --platform iphoneos --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.sBjI2Y/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os --back-deploy-swift-span
+Ignoring --strip-bitcode because --sign was not passed
+
+ValidateEmbeddedBinary /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/PlugIns/PCShare.appex (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/embeddedBinaryValidationUtility /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/PlugIns/PCShare.appex -info-plist-path /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/Info.plist
+
+GenerateDSYMFile /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app.dSYM /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/PCRemote (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/PCRemote -o /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app.dSYM
+
+AppIntentsSSUTraining (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/Info.plist --temp-dir-path /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/ssu --bundle-id io.github.tobikow.pcremote --product-path /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app --extracted-metadata-path /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/Metadata.appintents --metadata-file-list /Users/runner/work/_temp/device/Build/Intermediates.noindex/PCRemote.build/Release-iphoneos/PCRemote.build/PCRemote.DependencyMetadataFileList --source-file /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app/Info.plist --archive-ssu-assets
+2026-12-30 16:17:23.784 appintentsnltrainingprocessor[2621:10660] Parsing options for appintentsnltrainingprocessor
+2026-12-30 16:17:23.784 appintentsnltrainingprocessor[2621:10660] Starting AppIntents SSU YAML Generation
+2026-12-30 16:17:23.785 appintentsnltrainingprocessor[2621:10660] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-RegisterExecutionPolicyException /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app
+
+Validate /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    builtin-validationUtility /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app (in target 'PCRemote' from project 'PCRemote')
+    cd /Users/runner/work/aloe/aloe/ios
+    /usr/bin/touch -c /Users/runner/work/_temp/device/Build/Products/Release-iphoneos/PCRemote.app
+
+** BUILD SUCCEEDED **
+
