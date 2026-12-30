@@ -270,7 +270,7 @@ AirPlayServer/
 
 ## Contributing
 
-Bug reports, feature requests, and pull requests are welcome. Follow the existing C++ and Windows API style, test on Windows 10 or 11, and update the documentation when behavior changes.
+Bug reports, ideas and pull requests are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) says how, [SECURITY.md](SECURITY.md) where to report security problems, and [ACCESSIBILITY.md](ACCESSIBILITY.md) what works with assistive technology.
 
 ## License
 

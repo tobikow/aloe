@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem
+    url: https://github.com/tobikow/aloe/security/advisories/new
+    about: Report it in private, please.
+  - name: AirDrop driver or Wi-Fi card
+    url: https://github.com/zheznanohana/nekodrop/issues
+    about: The driver and the AirDrop engine are part of NekoDrop.

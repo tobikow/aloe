@@ -1,0 +1,58 @@
+name: Bug report
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Security problems belong in the [private form](https://github.com/tobikow/aloe/security/advisories/new), not here.
+  - type: dropdown
+    id: area
+    attributes:
+      label: What is it about?
+      options:
+        - Screen mirroring or video
+        - Music and sound
+        - AirDrop
+        - Connect iPhone (page or app)
+        - Recording and screenshots
+        - Installation and updates
+        - Accessibility
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happens?
+      description: Also say what you expected. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be repeated?
+      placeholder: |
+        1. Open ...
+        2. Choose ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of aloè
+      description: In Settings, under Updates
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Windows and Apple device
+      placeholder: Windows 11, iPhone 15 with iOS 27
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        For problems with connections, video or sound: start `aloe.exe --debug`, repeat the problem, and attach the newest file from `%LOCALAPPDATA%\aloe\logs`. It contains names and identifiers of your devices, so read it first.
